@@ -1,4 +1,4 @@
-## Free-text Explanations:
+## Free-text Explanations
 
 1. [Reframing Human-AI Collaboration for Generating Free-Text Explanations](https://arxiv.org/pdf/2112.08674.pdf), NAACL 2022
 
