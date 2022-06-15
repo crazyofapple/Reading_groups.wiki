@@ -5,3 +5,5 @@
 2. [Can language models learn from explanations in context?](http://arxiv.org/abs/2204.02329), DeepMind, 2022
 
 3. [The Unreliability of Explanations in Few-Shot In-Context Learning](http://arxiv.org/abs/2205.03401), Greg Durrett Group, 2022
+
+4. [On the Sensitivity and Stability of Model Interpretations in NLP](https://aclanthology.org/2022.acl-long.188.pdf), ACL, 2022
