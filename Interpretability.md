@@ -9,3 +9,7 @@
 ## Explanation Quality
 
 4. [On the Sensitivity and Stability of Model Interpretations in NLP](https://aclanthology.org/2022.acl-long.188.pdf), ACL, 2022
+
+5. [Logic Traps in Evaluating Attribution Scores](https://aclanthology.org/2022.acl-long.407.pdf)], ACL, 2022
+
+6. [Towards Faithful Explanations for Text Classification with Robustness Improvement and Explanation Guided Training](https://openreview.net/forum?id=zhPJGHBChd), ARR, 2022
